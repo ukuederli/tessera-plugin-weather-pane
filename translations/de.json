@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "screen": {
+    "choose": "Wetter-Entität wählen"
+  },
+  "app": {
+    "name": "Wetterkachel",
+    "summary": "Das Wetter als Bild, mit Temperatur, Feuchte, Druck und Wind.",
+    "tile_name": "Wetterkachel",
+    "tile_example": "Das Wetter jetzt, auf Wunsch mit eigenen Sensoren",
+    "temperature": "Eigener Temperatursensor",
+    "humidity": "Eigener Feuchtesensor",
+    "pressure": "Eigener Drucksensor",
+    "wind": "Eigener Windsensor",
+    "own_hint": "Leer: der Wert der Wetter-Entität.",
+    "wind_unit": "Windgeschwindigkeit in",
+    "wind_unit_hint": "Rechnet die Windgeschwindigkeit um, von der Wetter-Entität oder vom eigenen Sensor.",
+    "unit_auto": "Wie in Home Assistant",
+    "unit_kn": "kn (Knoten)",
+    "more": "Tag und Nacht",
+    "sun": "Sonne",
+    "sun_hint": "Zeigt nach Sonnenuntergang den Mond statt der Sonne.",
+    "unit_ms": "m/s",
+    "unit_kmh": "km/h",
+    "unit_mph": "mph"
+  }
+}

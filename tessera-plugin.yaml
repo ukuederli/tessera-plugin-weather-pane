@@ -1,0 +1,41 @@
+id: weather_pane
+version: 0.9.0
+api: "0.27"                       # an entity option with a default
+icon: weather-partly-cloudy
+maintainer: ukuederli
+license: MIT
+stage: beta
+topics: [weather]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 370                     # the 15 pictures
+
+tiles:
+  - id: weather
+    name: tile_name
+    icon: weather-partly-cloudy
+    sizes: { min: 1x1, max: 4x3 }
+    memory: 1000
+    example: tile_example
+    # The weather entity gives the condition, and every value no sensor below replaces.
+    domains: [weather]
+    attributes: [temperature, humidity, pressure, pressure_unit, wind_speed, wind_speed_unit]
+    from_device: true
+    options:
+      - { id: temperature, kind: entity, domains: [sensor], attributes: [unit_of_measurement], device_class: [temperature], label: temperature, hint: own_hint }
+      - { id: humidity, kind: entity, domains: [sensor], attributes: [unit_of_measurement], device_class: [humidity], label: humidity, hint: own_hint }
+      - { id: pressure, kind: entity, domains: [sensor], attributes: [unit_of_measurement], device_class: [atmospheric_pressure, pressure], label: pressure, hint: own_hint }
+      - { id: wind, kind: entity, domains: [sensor], attributes: [unit_of_measurement], device_class: [wind_speed], label: wind, hint: own_hint }
+      - id: wind_unit
+        kind: choice
+        default: auto
+        label: wind_unit
+        hint: wind_unit_hint
+        choices:
+          - { value: auto, label: unit_auto }
+          - { value: m/s, label: unit_ms }
+          - { value: km/h, label: unit_kmh }
+          - { value: mph, label: unit_mph }
+          - { value: kn, label: unit_kn }
+      - { id: sun, kind: entity, domains: [sun], default: sun.sun, group: more, label: sun, hint: sun_hint }

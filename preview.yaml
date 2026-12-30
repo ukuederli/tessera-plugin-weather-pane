@@ -1,0 +1,58 @@
+# What tools/preview.py shows.
+tiles:
+  - tile: weather
+    name: Own sensors
+    entity: weather.partlycloudy
+    options: { temperature: sensor.t, humidity: sensor.h, pressure: sensor.p, wind: sensor.w }
+    sizes: [1x1, 2x1, 2x2]
+  - tile: weather
+    name: Night
+    entity: weather.partlycloudy
+    options: { sun: sun.night, wind_unit: m/s }
+    sizes: [1x1, 2x1]
+  - tile: weather
+    name: Sensor away
+    entity: weather.sunny
+    options: { temperature: sensor.away }
+    sizes: [1x1]
+  - tile: weather
+    name: Nothing chosen
+    sizes: [1x1]
+  - { tile: weather, name: Clear night, entity: weather.clear_night, sizes: [1x1] }
+  - { tile: weather, name: Cloudy, entity: weather.cloudy, sizes: [1x1] }
+  - { tile: weather, name: Fog, entity: weather.fog, sizes: [1x1] }
+  - { tile: weather, name: Hail, entity: weather.hail, sizes: [1x1] }
+  - { tile: weather, name: Lightning, entity: weather.lightning, sizes: [1x1] }
+  - { tile: weather, name: Lightning rainy, entity: weather.lightning_rainy, sizes: [1x1] }
+  - { tile: weather, name: Partlycloudy, entity: weather.partlycloudy, sizes: [1x1] }
+  - { tile: weather, name: Pouring, entity: weather.pouring, sizes: [1x1] }
+  - { tile: weather, name: Rainy, entity: weather.rainy, sizes: [1x1] }
+  - { tile: weather, name: Snowy, entity: weather.snowy, sizes: [1x1] }
+  - { tile: weather, name: Snowy rainy, entity: weather.snowy_rainy, sizes: [1x1] }
+  - { tile: weather, name: Sunny, entity: weather.sunny, sizes: [1x1] }
+  - { tile: weather, name: Windy, entity: weather.windy, sizes: [1x1] }
+  - { tile: weather, name: Windy variant, entity: weather.windy_variant, sizes: [1x1] }
+  - { tile: weather, name: Exceptional, entity: weather.exceptional, sizes: [1x1] }
+states:
+  sensor.t: { state: "5.9", attributes: { friendly_name: Outside, unit_of_measurement: "°C" } }
+  sensor.h: { state: "100", attributes: { friendly_name: Outside, unit_of_measurement: "%" } }
+  sensor.p: { state: "969.2", attributes: { friendly_name: Outside, unit_of_measurement: hPa } }
+  sensor.w: { state: "0.0", attributes: { friendly_name: Outside, unit_of_measurement: m/s } }
+  sensor.away: { state: unavailable, attributes: { friendly_name: Away, unit_of_measurement: "°C" } }
+  sun.sun: { state: above_horizon, attributes: { friendly_name: Sun } }
+  sun.night: { state: below_horizon, attributes: { friendly_name: Sun } }
+  weather.clear_night: { state: clear-night, attributes: { friendly_name: Home, temperature: -12.4, humidity: 55, pressure: 1013, pressure_unit: hPa, wind_speed: 0.0, wind_speed_unit: km/h } }
+  weather.cloudy: { state: cloudy, attributes: { friendly_name: Home, temperature: -9.4, humidity: 58, pressure: 1012, pressure_unit: hPa, wind_speed: 2.6, wind_speed_unit: km/h } }
+  weather.fog: { state: fog, attributes: { friendly_name: Home, temperature: -6.4, humidity: 61, pressure: 1011, pressure_unit: hPa, wind_speed: 5.2, wind_speed_unit: km/h } }
+  weather.hail: { state: hail, attributes: { friendly_name: Home, temperature: -3.4, humidity: 64, pressure: 1010, pressure_unit: hPa, wind_speed: 7.8, wind_speed_unit: km/h } }
+  weather.lightning: { state: lightning, attributes: { friendly_name: Home, temperature: -0.4, humidity: 67, pressure: 1009, pressure_unit: hPa, wind_speed: 10.4, wind_speed_unit: km/h } }
+  weather.lightning_rainy: { state: lightning-rainy, attributes: { friendly_name: Home, temperature: 2.6, humidity: 70, pressure: 1008, pressure_unit: hPa, wind_speed: 13.0, wind_speed_unit: km/h } }
+  weather.partlycloudy: { state: partlycloudy, attributes: { friendly_name: Home, temperature: 5.6, humidity: 73, pressure: 1007, pressure_unit: hPa, wind_speed: 15.6, wind_speed_unit: km/h } }
+  weather.pouring: { state: pouring, attributes: { friendly_name: Home, temperature: 8.6, humidity: 76, pressure: 1006, pressure_unit: hPa, wind_speed: 18.2, wind_speed_unit: km/h } }
+  weather.rainy: { state: rainy, attributes: { friendly_name: Home, temperature: 11.6, humidity: 79, pressure: 1005, pressure_unit: hPa, wind_speed: 20.8, wind_speed_unit: km/h } }
+  weather.snowy: { state: snowy, attributes: { friendly_name: Home, temperature: 14.6, humidity: 82, pressure: 1004, pressure_unit: hPa, wind_speed: 23.4, wind_speed_unit: km/h } }
+  weather.snowy_rainy: { state: snowy-rainy, attributes: { friendly_name: Home, temperature: 17.6, humidity: 85, pressure: 1003, pressure_unit: hPa, wind_speed: 26.0, wind_speed_unit: km/h } }
+  weather.sunny: { state: sunny, attributes: { friendly_name: Home, temperature: 20.6, humidity: 88, pressure: 1002, pressure_unit: hPa, wind_speed: 28.6, wind_speed_unit: km/h } }
+  weather.windy: { state: windy, attributes: { friendly_name: Home, temperature: 23.6, humidity: 91, pressure: 1001, pressure_unit: hPa, wind_speed: 31.2, wind_speed_unit: km/h } }
+  weather.windy_variant: { state: windy-variant, attributes: { friendly_name: Home, temperature: 26.6, humidity: 94, pressure: 1000, pressure_unit: hPa, wind_speed: 33.8, wind_speed_unit: km/h } }
+  weather.exceptional: { state: exceptional, attributes: { friendly_name: Home, temperature: 29.6, humidity: 97, pressure: 999, pressure_unit: hPa, wind_speed: 36.4, wind_speed_unit: km/h } }

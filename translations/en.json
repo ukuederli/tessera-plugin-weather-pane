@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {
+    "choose": "Choose a weather entity"
+  },
+  "app": {
+    "name": "Weather pane",
+    "summary": "The weather as a picture, with temperature, humidity, pressure and wind.",
+    "tile_name": "Weather pane",
+    "tile_example": "The weather now, with your own sensors if you like",
+    "temperature": "Own temperature sensor",
+    "humidity": "Own humidity sensor",
+    "pressure": "Own pressure sensor",
+    "wind": "Own wind sensor",
+    "own_hint": "Empty: the value of the weather entity.",
+    "wind_unit": "Wind speed in",
+    "wind_unit_hint": "Converts the wind speed, from the weather entity or your own sensor.",
+    "unit_auto": "As in Home Assistant",
+    "unit_kn": "kn (knots)",
+    "more": "Day and night",
+    "sun": "Sun",
+    "sun_hint": "Shows the moon instead of the sun after sunset.",
+    "unit_ms": "m/s",
+    "unit_kmh": "km/h",
+    "unit_mph": "mph"
+  }
+}
